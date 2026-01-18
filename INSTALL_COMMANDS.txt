@@ -1,0 +1,23 @@
+# Run these commands in PowerShell (in order)
+
+# Step 1: Navigate to project
+cd c:\xampp\htdocs\project
+
+# Step 2: Install dependencies (press Ctrl+C if it hangs on GitHub auth, then retry)
+composer install
+
+# Step 3: Generate application key
+php artisan key:generate
+
+# Step 4: Create database (via MySQL command or phpMyAdmin)
+# Option A - Command line:
+# mysql -u root -e "CREATE DATABASE budget_tracker"
+# Option B - Open http://localhost/phpmyadmin and create database manually
+
+# Step 5: Run migrations
+php artisan migrate
+
+# Step 6: Start development server
+php artisan serve
+
+# Step 7: Open browser to http://localhost:8000
